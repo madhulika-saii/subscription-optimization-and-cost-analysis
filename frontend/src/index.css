@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply transition-colors duration-300 antialiased bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-50;
+  }
+}
+
+.glass-panel {
+  @apply bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-md transition-colors duration-300;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white font-semibold py-3 rounded-lg transition-all transform hover:-translate-y-0.5 shadow-lg shadow-blue-500/30 dark:shadow-purple-900/40;
+}
